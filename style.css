@@ -1,0 +1,171 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Poppins;
+}
+
+body{
+background:#f8fafc;
+color:#111;
+}
+
+
+/* NAVBAR */
+
+nav{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 8%;
+background:white;
+box-shadow:0 2px 10px rgba(0,0,0,0.05);
+}
+
+.logo{
+color:#6c63ff;
+}
+
+nav ul{
+display:flex;
+list-style:none;
+gap:30px;
+}
+
+nav a{
+text-decoration:none;
+color:#333;
+}
+
+.apply-btn{
+background:#6c63ff;
+color:white;
+border:none;
+padding:10px 18px;
+border-radius:6px;
+cursor:pointer;
+}
+
+
+/* HERO */
+
+.hero{
+height:90vh;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+background:linear-gradient(135deg,#6c63ff,#8b85ff);
+color:white;
+padding:40px;
+}
+
+.hero h1{
+font-size:48px;
+margin-bottom:20px;
+}
+
+.hero p{
+max-width:600px;
+margin:auto;
+margin-bottom:25px;
+}
+
+.main-btn{
+padding:14px 28px;
+border:none;
+background:#22c55e;
+color:white;
+border-radius:6px;
+cursor:pointer;
+font-size:16px;
+}
+
+
+/* ABOUT */
+
+.about{
+padding:80px 10%;
+text-align:center;
+}
+
+.about-cards{
+display:flex;
+gap:30px;
+margin-top:40px;
+justify-content:center;
+}
+
+.card{
+background:white;
+padding:30px;
+border-radius:10px;
+box-shadow:0 5px 20px rgba(0,0,0,0.05);
+width:250px;
+}
+
+
+/* STEPS */
+
+.steps{
+background:#eef2ff;
+padding:80px 10%;
+text-align:center;
+}
+
+.step-box{
+display:flex;
+gap:40px;
+margin-top:40px;
+justify-content:center;
+}
+
+.step{
+background:white;
+padding:30px;
+border-radius:10px;
+width:250px;
+}
+
+
+/* STARTUPS */
+
+.startups{
+padding:80px 10%;
+text-align:center;
+}
+
+.startup-cards{
+display:flex;
+gap:30px;
+margin-top:40px;
+justify-content:center;
+}
+
+.startup{
+background:white;
+padding:30px;
+border-radius:10px;
+width:250px;
+box-shadow:0 5px 20px rgba(0,0,0,0.05);
+}
+
+
+/* CTA */
+
+.cta{
+background:#6c63ff;
+color:white;
+text-align:center;
+padding:70px;
+}
+
+
+/* FOOTER */
+
+footer{
+text-align:center;
+padding:20px;
+background:#111;
+color:white;
+}
